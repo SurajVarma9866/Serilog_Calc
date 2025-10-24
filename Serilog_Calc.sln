@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Serilog_Calc", "Serilog_Calc\Serilog_Calc.csproj", "{148B9F81-636A-4B10-83E6-AB479825297A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{148B9F81-636A-4B10-83E6-AB479825297A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{148B9F81-636A-4B10-83E6-AB479825297A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{148B9F81-636A-4B10-83E6-AB479825297A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{148B9F81-636A-4B10-83E6-AB479825297A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F2C7DF64-1EF3-473F-A730-7B2CA5DA8224}
+	EndGlobalSection
+EndGlobal
